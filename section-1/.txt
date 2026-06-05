@@ -1,0 +1,11 @@
+ช่วยออกแบบระบบ Project Access Control โดยมีเงื่อนไขดังนี้
+
+Admin สามารถ Create Project และ Assign Task ให้ Employee ได้
+Employee สามารถ View และ Update Status ได้เฉพาะ Task ที่ได้รับมอบหมายเท่านั้น
+
+ทำตามขั้นตอนนี้
+1. สร้าง Flowchart แสดงการทำงานของระบบ
+2. แยก Flow ของ Admin และ Employee ให้ชัดเจน
+3. ตรวจสอบความถูกต้องของเส้นเชื่อม (Flow Direction)
+4. ตรวจสอบว่า Business Logic ตรงตาม Requirement
+5. แจ้งหากมีขั้นตอนหรือเส้นเชื่อมที่อาจทำให้เกิดความสับสน
